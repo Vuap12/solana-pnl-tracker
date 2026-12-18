@@ -2,7 +2,7 @@
 
 Profit and loss for any Solana wallet's memecoin trades, worked out from its on-chain transactions. Realized profit, open positions at live prices, win rate and per-token ROI, in SOL.
 
-![Node 22+](https://img.shields.io/badge/node-%E2%89%A522-5FA04E?logo=node.js&logoColor=white) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Website](https://img.shields.io/badge/website-blixtrade.github.io-8b5cf6)](https://blixtrade.github.io/solana-pnl-tracker/)
+[![npm version](https://img.shields.io/npm/v/solana-pnl-tracker?color=14f195)](https://www.npmjs.com/package/solana-pnl-tracker) [![npm downloads](https://img.shields.io/npm/dm/solana-pnl-tracker)](https://www.npmjs.com/package/solana-pnl-tracker) ![Node 22+](https://img.shields.io/badge/node-%E2%89%A522-5FA04E?logo=node.js&logoColor=white) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Website](https://img.shields.io/badge/website-blixtrade.github.io-8b5cf6)](https://blixtrade.github.io/solana-pnl-tracker/)
 
 > Free and open source, part of the [Blix Trade](https://github.com/blixtrade) toolkit. For the live version with AI ratings on every coin, wallet tracking and one-click trading at 0% fees, see **[BLIX, the Solana memecoin terminal](https://blixvip.com/solana-pnl-tracker?utm_source=github&utm_medium=readme&utm_campaign=solana-pnl-tracker)**.
 
@@ -17,10 +17,10 @@ Profit and loss for any Solana wallet's memecoin trades, worked out from its on-
 
 You need [Node.js](https://nodejs.org) 22 or newer. There is nothing else to install: no dependencies, no API keys.
 
-Run it straight from GitHub:
+Run it with npx (no install):
 
 ```bash
-npx -y github:blixtrade/solana-pnl-tracker <wallet>
+npx -y solana-pnl-tracker <wallet>
 ```
 
 Or clone it:
