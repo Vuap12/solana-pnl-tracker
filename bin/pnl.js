@@ -4,6 +4,13 @@ import { parseWalletTx, solUsd, tokenInfo } from "../lib/swaps.js";
 import { computePnl, spanOf, toCsv } from "../lib/pnl.js";
 import { sol, usdOf } from "../lib/format.js";
 
+if (process.argv.includes("--version") || process.argv.includes("-v")) {
+  const { readFileSync: _rfs } = await import("node:fs");
+  const { version: _v } = JSON.parse(_rfs(new URL("../package.json", import.meta.url), "utf8"));
+  console.log(_v);
+  process.exit(0);
+}
+
 const HELP = `solana-pnl-tracker: profit and loss for any Solana wallet, in SOL
 
 Usage:
